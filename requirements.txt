@@ -1,0 +1,6 @@
+# TimeMind-AI
+# 轻量级AI时间追踪与智能生产力分析引擎
+# Zero dependencies - 纯Python标准库实现
+
+# 本工具完全基于Python标准库，无需安装任何第三方依赖
+# Python版本要求: >= 3.8
